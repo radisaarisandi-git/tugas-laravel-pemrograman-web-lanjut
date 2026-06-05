@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: white;
+    color: rgb(0, 110, 179);
+}
+
+nav {
+    background-color: lightskyblue;
+    padding: 15px 30px;
+    text-align: center;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+    font-size: 15px;
+}
+
+nav a:hover{
+    color: blue;
+}
+
+section {
+    max-width: 800px;
+    margin: 40px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid lightblue;
+}
+
+h2 {
+    margin-bottom: 5px;
+}
+
+ul {
+    margin-left: 20px;
+    margin-top: 8px;
+}
+
+ul li {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.card{
+    width: 500px;
+    margin: 50px auto;
+    padding: 25px;
+    border: 1px solid lightskyblue;
+    border-radius: 10px;
+}
+
+.card h2{
+    color: #0077cc;
+    margin-bottom: 30px;
+}
+
+.info{
+    display: grid;
+    grid-template-columns: 180px auto;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.left{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.info a{
+    text-decoration: none;
+    color: lightskyblue;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: lightskyblue;
+    color: #ffffff;
+    font-size: 13px;
+    margin-top: 40px;
+}
